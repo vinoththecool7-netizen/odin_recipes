@@ -1,1 +1,1 @@
-# odin_recipes
+Recipe
